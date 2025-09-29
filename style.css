@@ -1,0 +1,402 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333333;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333333;
+}
+header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333333;
+  font-weight: 500;
+}
+header nav a:hover {
+  color: #B88E2F;
+}
+header .icons span {
+  margin-left: 15px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: #FFF3E3; 
+}
+.hero-text h4 {
+  color: #898989;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.hero-text h1 {
+  font-size: 48px;
+  margin: 10px 0;
+  color: #333333;
+  line-height: 1.2;
+}
+.hero-text p {
+  color: #898989;
+  margin-bottom: 20px;
+}
+.hero-text button {
+  padding: 15px 30px;
+  background: #B88E2F;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+.hero-text button:hover {
+  background: #333333;
+}
+.hero-img img {
+  max-width: 450px;
+}
+
+.products {
+  padding: 80px 50px;
+  text-align: center;
+}
+.products h2 {
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+.card {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fff;
+  position: relative;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+.card p {
+  color: #898989;
+  font-size: 14px;
+}
+
+.tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #E97171; 
+  color: #fff;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.tag.new {
+  background: #2EC1AC; 
+}
+
+.inspiration {
+  padding: 80px 50px;
+  background: #FCF8F3;
+  text-align: center;
+}
+.inspiration h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.inspiration p {
+  color: #898989;
+  margin-bottom: 20px;
+}
+.inspiration button {
+  padding: 12px 25px;
+  background: #B88E2F;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+.gallery {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.gallery img {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  background: #fff;
+  padding: 50px 20px;
+  border-top: 1px solid #eee;
+  color: #333333;
+}
+footer .footer-col {
+  flex: 1;
+  padding: 0 20px;
+}
+footer h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+footer p,
+footer a {
+  color: #898989;
+  font-size: 14px;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+}
+footer input {
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+footer button {
+  padding: 10px 20px;
+  background: #B88E2F;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.products-section{
+  padding:60px 6%;
+  background:#fdfdfd;
+}
+
+.products-section h2{
+  text-align:center;
+  font-size:1.8rem;
+  margin-bottom:30px;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap:28px;
+}
+
+.product-card{
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 4px 16px rgba(0,0,0,0.06);
+  transition:transform .2s, box-shadow .2s;
+  cursor:pointer;
+  position:relative;
+}
+
+.product-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 28px rgba(0,0,0,0.08);
+}
+
+.product-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.product-info{
+  padding:16px;
+}
+
+.product-info h3{
+  font-size:1.1rem;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+.product-info p{
+  color:#6b7280;
+  font-size:0.95rem;
+  margin-bottom:8px;
+  line-height:1.4;
+}
+
+.product-info .price{
+  font-weight:700;
+  color:#111827;
+}
+
+
+.product-tag{
+  position:absolute;
+  top:12px;
+  right:12px;
+  background:#ff6b6b;
+  color:#fff;
+  font-size:0.8rem;
+  padding:4px 10px;
+  border-radius:20px;
+  font-weight:600;
+}
+
+.products-section{
+  padding:60px 6%;
+  background:#fdfdfd;
+}
+
+.products-section h2{
+  text-align:center;
+  font-size:1.8rem;
+  margin-bottom:30px;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap:28px;
+}
+
+.product-card{
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 4px 16px rgba(0,0,0,0.06);
+  transition:transform .2s, box-shadow .2s;
+  cursor:pointer;
+  position:relative;
+}
+
+.product-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 28px rgba(0,0,0,0.08);
+}
+
+.product-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.product-info{
+  padding:16px;
+}
+
+.product-info h3{
+  font-size:1.1rem;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+.product-info p{
+  color:#6b7280;
+  font-size:0.95rem;
+  margin-bottom:8px;
+  line-height:1.4;
+}
+
+.product-info .price{
+  font-weight:700;
+  color:#111827;
+}
+
+
+.product-tag{
+  position:absolute;
+  top:12px;
+  right:12px;
+  background:#ff6b6b;
+  color:#fff;
+  font-size:0.8rem;
+  padding:4px 10px;
+  border-radius:20px;
+  font-weight:600;
+}
+
+.product-tag.new{ background:#10b981; } 
+
+.footer {
+  background-color: #f9f3f0;
+  padding: 60px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap:40px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 10px;
+  color: #666;
+  cursor: pointer;
+}
+
+.footer-column input {
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+.footer-column button {
+  background-color: #a87452;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
